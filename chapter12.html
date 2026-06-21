@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الفصل 12: البيولوجيا الجزيئية للمورثة | أحياء بالعربي</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800&family=Tajawal:wght@400;500;700&family=Inter:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="theme-c12">
+
+<nav class="topnav">
+  <div class="wrap">
+    <a href="index.html" class="brand">
+      <svg class="dna-mark" viewBox="0 0 26 26" fill="none">
+        <path d="M6 2C6 7 20 7 20 12C20 17 6 17 6 22" stroke="#14B8A6" stroke-width="2" stroke-linecap="round"/>
+        <path d="M20 2C20 7 6 7 6 12C6 17 20 17 20 22" stroke="#E8A33D" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="9.2" cy="4.4" r="1.4" fill="#14B8A6"/><circle cx="16.8" cy="4.4" r="1.4" fill="#E8A33D"/>
+        <circle cx="13" cy="12" r="1.4" fill="#14B8A6"/><circle cx="9.2" cy="19.6" r="1.4" fill="#E8A33D"/><circle cx="16.8" cy="19.6" r="1.4" fill="#14B8A6"/>
+      </svg>
+      <span>أحياء بالعربي<small>Biology Study Companion</small></span>
+    </a>
+    <div class="navlinks">
+      <a href="chapter9.html">الفصل 9</a>
+      <a href="chapter12.html">الفصل 12</a>
+      <a href="chapter13.html">الفصل 13</a>
+      <a href="chapter14.html">الفصل 14</a>
+      <a href="chapter31.html">الفصل 31</a>
+    </div>
+  </div>
+</nav>
+
+<header class="chapter-hero">
+  <div class="wrap">
+    <div class="breadcrumb"><a href="index.html">الرئيسية</a> ⟵ الفصل 12</div>
+    <div class="chnum-big">CHAPTER 12 · LECTURE OUTLINE</div>
+    <h1>البيولوجيا الجزيئية للمورثة</h1>
+    <p class="en-sub">Molecular Biology of the Gene</p>
+    <div class="toc">
+      <a href="#material">12.1 المادة الوراثية</a>
+      <a href="#replication">12.2 تضاعف الدنا</a>
+      <a href="#code">12.3 الشفرة الوراثية</a>
+      <a href="#transcription">12.4 النسخ</a>
+      <a href="#translation">12.5 الترجمة</a>
+      <a href="#chromosome">12.6 الكروموسوم اليوكاريوتي</a>
+      <a href="#quiz">اختبار 50 سؤال</a>
+    </div>
+  </div>
+</header>
+
+<main class="lesson">
+  <div class="wrap">
+
+    <!-- 12.1 -->
+    <section class="lesson-block" id="material">
+      <span class="tag">12.1</span>
+      <h2>المادة الوراثية (The Genetic Material)</h2>
+      <p>أراد العلماء معرفة طبيعة المادة المسؤولة عن نقل الصفات الوراثية. درس <span class="term">فريدريك جريفيث</span> ضراوة بكتيريا المكورات الرئوية (Streptococcus pneumoniae) باستخدام سلالتين: سلالة S المغلّفة بمحفظة مخاطية والمسببة للمرض (تُكوّن مستعمرات لامعة)، وسلالة R غير المغلّفة وغير الممرضة (مستعمرات باهتة). عندما حقن جريفيث الفئران بسلالة S المقتولة بالحرارة مع سلالة R الحية معاً، ماتت الفئران، وعُزلت من جثثها سلالة S حية! استنتج جريفيث أن هناك مادة من السلالة الميتة "حوّلت" السلالة الحية غير الضارة إلى سلالة ممرضة — وهي ظاهرة سُميت <span class="term">التحوّل (Transformation)</span>. لاحقاً أثبت إيفري وزملاؤه أن هذه المادة المحوِّلة هي الـ <span class="term">DNA</span> تحديداً، وأن دنا الخلايا الميتة يندمج في جينوم الخلايا الحية.</p>
+      <div class="keybox"><b>تطبيق حديث:</b> تقنية التحول هي أساس هندسة الكائنات المعدلة وراثياً (GMOs)؛ فمثلاً يُعزل جين البروتين الأخضر المتألق (GFP) من قنديل البحر ويُنقل إلى بكتيريا أو أجنّة كائنات أخرى لجعلها "تتوهج" في الظلام، وهي أداة شائعة كمؤشر بيولوجي في التقنية الحيوية.</div>
+
+      <h3>تركيب الدنا وقاعدة شارجاف</h3>
+      <p>يتكوّن DNA من أربع نيوكليوتيدات: قاعدتان بيوريّتان هما <span class="term">الأدنين (A)</span> و<span class="term">الجوانين (G)</span>، وقاعدتان بيريميدينيتان هما <span class="term">الثايمين (T)</span> و<span class="term">السايتوسين (C)</span>. لاحظ <span class="term">إرفين شارجاف</span> أن نسب القواعد تختلف من نوع لآخر لكنها ثابتة داخل أفراد النوع الواحد، وأن كمية A تساوي دائماً كمية T، وكمية G تساوي دائماً كمية C — وهذا ما يُعرف بـ <span class="term">قاعدة شارجاف</span>، وقد أوحى ذلك بأن الدنا يعتمد على الازدواج التكاملي للقواعد لتخزين المعلومة الوراثية. يحتوي الكروموسوم البشري الواحد في المتوسط على نحو 140 مليون زوج قاعدي.</p>
+
+      <h3>اكتشاف التركيب الحلزوني المزدوج</h3>
+      <p>استخدمت <span class="term">روزاليند فرانكلين</span> حيود الأشعة السينية على ألياف الدنا المركّز، فحصلت على أنماط حيود أثبتت أن الدنا له شكل حلزوني وأن جزءاً من هذا الحلزون يتكرر بانتظام. اعتماداً على هذه البيانات، اقترح <span class="term">واطسون وكريك</span> عام 1953 نموذج <span class="term">الحلزون المزدوج (Double Helix)</span> أشبه بسلم ملتوٍ: جانباه عبارة عن العمود الفقري السكري-الفوسفاتي، أما درجاته فهي القواعد النيتروجينية المرتبطة بروابط هيدروجينية، حيث يرتبط البيورين دائماً بالبيريميدين المكمّل له (A مع T، وG مع C) — وهو اكتشاف نال عنه واطسون وكريك جائزة نوبل عام 1962.</p>
+    </section>
+
+    <!-- 12.2 -->
+    <section class="lesson-block" id="replication">
+      <span class="tag">12.2</span>
+      <h2>تضاعف الدنا (Replication of DNA)</h2>
+      <p>تضاعف الدنا هو عملية نسخ جزيء الدنا. تتم العملية بطريقة <span class="term">شبه محافظة (Semiconservative)</span>: كل سلسلة من الحلزون المزدوج الأصلي (الجزيء الأبوي) تعمل كقالب لتركيب سلسلة جديدة في الجزيء البنوي، بحيث يحتوي كل جزيء بنوي على سلسلة قديمة وسلسلة جديدة.</p>
+      <p>تمر عملية التضاعف بثلاث خطوات أساسية: (1) فك الالتفاف وفصل سلسلتي الدنا الأبوي، (2) ازدواج تكاملي بين النيوكليوتيدات الجديدة الحرة ونيوكليوتيدات السلسلة القالب، (3) ربط النيوكليوتيدات لتكوين السلسلة الجديدة.</p>
+
+      <div class="note-grid">
+        <div class="note-card">
+          <h4>التضاعف في بدائيات النوى</h4>
+          <p>كروموسوم حلقي واحد، يبدأ التضاعف من نقطة منشأ واحدة ويتحرك في الاتجاهين معاً حول الحلقة، منتجاً حلقتين متطابقتين. يستغرق نحو 40 دقيقة رغم أن الخلية قد تنقسم كل 20 دقيقة، لذا قد تبدأ دورة تضاعف جديدة قبل اكتمال السابقة.</p>
+        </div>
+        <div class="note-card">
+          <h4>التضاعف في اليوكاريوتات</h4>
+          <p>يبدأ من نقاط منشأ متعددة على طول كل كروموسوم خطي، فتتشكّل "فقاعات تضاعف" (Replication Bubbles) تتمدد في الاتجاهين حتى تلتقي ببعضها، ويتطلب إنزيم DNA بوليميراز.</p>
+        </div>
+      </div>
+
+      <h3>السلسلة القائدة والسلسلة المتأخرة</h3>
+      <p>عند شوكة التضاعف (Replication Fork) تُبنى السلسلة الجديدة في اتجاه واحد فقط (′5 إلى ′3)؛ فتُبنى <span class="term">السلسلة القائدة (Leading Strand)</span> بشكل متواصل، بينما تُبنى <span class="term">السلسلة المتأخرة (Lagging Strand)</span> على هيئة قطع قصيرة تُسمى <span class="term">شظايا أوكازاكي (Okazaki Fragments)</span>، تبدأ كل منها بقطعة بادئة من RNA (RNA Primer)، ثم يربطها إنزيم <span class="term">DNA ليجيز</span> معاً لاحقاً.</p>
+
+      <h3>دقة التضاعف</h3>
+      <p>إنزيم DNA بوليميراز دقيق جداً، لكنه يرتكب خطأ تقريباً مرة كل 100,000 زوج قاعدي، وهو قادر على تمييز الأخطاء وتصحيحها بنفسه أثناء عملية التضاعف (Proofreading).</p>
+    </section>
+
+    <!-- 12.3 -->
+    <section class="lesson-block" id="code">
+      <span class="tag">12.3</span>
+      <h2>الشفرة الوراثية (The Genetic Code of Life)</h2>
+      <p>من خلال تجارب على فطر Neurospora crassa، اقترح <span class="term">بيدل وتيتوم</span> فرضية "جين واحد - إنزيم واحد" (One-Gene-One-Enzyme)، وهي أساس فكرة أن الدنا يحدد تركيب البروتينات. تنتقل المعلومة الوراثية من الـ DNA إلى البنية والوظيفة عبر ما يُعرف بـ <span class="term">العقيدة المركزية لعلم الأحياء الجزيئي (Central Dogma)</span>: الدنا يحدد تسلسل نيوكليوتيدات الـ RNA، والـ RNA بدوره يتحكم بالتركيب الأولي للبروتين (DNA → RNA → Protein).</p>
+
+      <h3>أنواع الـ RNA</h3>
+      <p>الـ RNA بوليمر من نيوكليوتيدات تحتوي سكر الرايبوز بدلاً من ديوكسي رايبوز، وتستخدم قاعدة <span class="term">اليوراسيل (U)</span> بدلاً من الثايمين. أنواعه الثلاثة الرئيسية:</p>
+      <div class="note-grid">
+        <div class="note-card"><h4>mRNA (الرسول)</h4><p>ينقل الرسالة الوراثية من الدنا في النواة إلى الريبوسومات في السيتوبلازم.</p></div>
+        <div class="note-card"><h4>rRNA (الريبوسومي)</h4><p>يُكوّن الريبوسومات التي تقرأ رسالة الـ mRNA.</p></div>
+        <div class="note-card"><h4>tRNA (الناقل)</h4><p>ينقل الحمض الأميني المناسب إلى الريبوسوم أثناء تصنيع البروتين.</p></div>
+      </div>
+
+      <h3>الكودون ووحدة الشفرة</h3>
+      <p>تتكوّن الشفرة الوراثية من <span class="term">كودونات (Codons)</span>، وكل كودون عبارة عن ثلاث قواعد من قواعد الـ mRNA (U، A، C، G) — أي أن "الأبجدية" الوراثية مكونة من 4 حروف فقط، و"الكلمات" (الكودونات) كلها بطول 3 حروف، مما ينتج 64 تركيبة ممكنة (Triplets) تكفي لتشفير الأحماض الأمينية العشرين.</p>
+
+      <h3>خصائص الشفرة الوراثية</h3>
+      <ul>
+        <li><b>عالمية (Universal):</b> جميع الكائنات الحية تقريباً تستخدم نفس الشفرة بنفس الطريقة.</li>
+        <li><b>متكررة/زائدة (Degenerate):</b> 64 كودوناً لـ 20 حمضاً أمينياً فقط، فمعظم الأحماض الأمينية يشفّرها أكثر من كودون واحد.</li>
+        <li><b>غير غامضة (Unambiguous):</b> كل كودون يحدد حمضاً أمينياً واحداً فقط، ولا يشترك كودون واحد بين حمضين مختلفين.</li>
+        <li><b>تحتوي إشارات بداية ونهاية:</b> كودون البداية AUG (مثيونين)، وكودونات التوقف الثلاثة (UAA، UAG، UGA) لا تشفّر أي حمض أميني، بل تشبه علامات الترقيم.</li>
+      </ul>
+    </section>
+
+    <!-- 12.4 -->
+    <section class="lesson-block" id="transcription">
+      <span class="tag">12.4</span>
+      <h2>الخطوة الأولى: النسخ (Transcription)</h2>
+      <p>النسخ هو العملية التي تُستخدم فيها سلسلة من الدنا كقالب لإنتاج جزيء RNA. تنفك المورثة (الجين) ليتعرض جزء من قواعدها (سلسلة "المعنى")، فترتبط نيوكليوتيدات الـ RNA الحرة بالقواعد المكشوفة وفق قاعدة C≡G وA≡U، وينتج عن نسخ المورثة كاملة جزيء يُسمى <span class="term">ما قبل الرسول (pre-mRNA)</span>، وتسلسل قواعده مكمّل لتسلسل قواعد الدنا.</p>
+      <p>يقوم إنزيم <span class="term">RNA بوليميراز</span> بربط نيوكليوتيدات الـ RNA معاً، بدءاً من منطقة تُسمى <span class="term">المُحفّز (Promoter)</span> وحتى منطقة <span class="term">المُنهي (Terminator)</span>.</p>
+
+      <h3>معالجة ما قبل الرسول (Pre-mRNA Processing)</h3>
+      <p>قبل خروج الـ pre-mRNA من نواة الخلية اليوكاريوتية، تطرأ عليه تعديلات مهمة:</p>
+      <div class="note-grid">
+        <div class="note-card"><h4>القبعة (5′ Cap)</h4><p>نيوكليوتيد جوانين معدّل يساعد الريبوسوم على تحديد موقع بدء الترجمة.</p></div>
+        <div class="note-card"><h4>الذيل البولي-A (3′ Poly-A Tail)</h4><p>150–200 أدنين، يسهّل خروج الـ mRNA من النواة ويحميه من إنزيمات التحلل.</p></div>
+      </div>
+      <p>يتكوّن الـ pre-mRNA من <span class="term">إكسونات (Exons)</span> ستُترجم لاحقاً، و<span class="term">إنترونات (Introns)</span> تقع بينها ولن تُترجم. يقوم مركّب <span class="term">السبليسوسوم (Spliceosome)</span> بعملية <span class="term">القطع واللصق (RNA Splicing)</span>: إزالة الإنترونات ولصق الإكسونات المتبقية معاً، فينتج <span class="term">mRNA ناضج</span> جاهز للخروج من النواة. (في بدائيات النوى، تقوم بعض الإنترونات بقطع نفسها ذاتياً دون الحاجة لسبليسوسوم).</p>
+      <div class="keybox"><b>وظائف محتملة للإنترونات:</b> السماح بدمج الإكسونات بترتيبات مختلفة لإنتاج عدة أنواع mRNA من جين واحد (قطع وربط بديل)، تنظيم التعبير الجيني، وربما تشجيع العبور الوراثي (Crossing-over) أثناء الانقسام الاختزالي.</div>
+    </section>
+
+    <!-- 12.5 -->
+    <section class="lesson-block" id="translation">
+      <span class="tag">12.5</span>
+      <h2>الخطوة الثانية: الترجمة (Translation)</h2>
+      <p>الترجمة هي العملية التي يوجّه فيها تسلسل الكودونات في الـ mRNA على الريبوسوم تسلسل الأحماض الأمينية في عديد الببتيد؛ أي ترجمة تسلسل حمض نووي إلى تسلسل بروتيني.</p>
+
+      <h3>جزيء الـ tRNA</h3>
+      <p>لكل جزيء tRNA موقعا ارتباط: أحدهما يحمل ثلاثياً يُسمى <span class="term">المضاد للكودون (Anticodon)</span> يرتبط بكودون الـ mRNA، والآخر يرتبط بحمض أميني محدد. تقوم إنزيمات تُسمى <span class="term">tRNA Synthetases</span> بربط الحمض الأميني الصحيح بجزيء الـ tRNA الصحيح، بحيث يرتبط كل tRNA يحمل مضاداً معيناً دائماً بنفس الحمض الأميني.</p>
+
+      <h3>تركيب الريبوسوم</h3>
+      <p>يتكوّن الريبوسوم من وحدتين فرعيتين (كبيرة وصغيرة) من الـ rRNA المُنتَج من قالب دنا في النوية. يحتوي الريبوسوم المكتمل على ثلاثة مواقع ارتباط: موقع <span class="term">E</span> (خروج)، موقع <span class="term">P</span> (الببتيد)، وموقع <span class="term">A</span> (الحمض الأميني).</p>
+
+      <h3>مراحل الترجمة الثلاث</h3>
+      <div class="note-grid">
+        <div class="note-card">
+          <h4>1) البدء (Initiation)</h4>
+          <p>ترتبط الوحدة الفرعية الصغيرة بالـ mRNA عند كودون البداية AUG، يرتبط الـ tRNA البادئ (مضاده UAC، يحمل المثيونين) بالموقع P، ثم تنضم الوحدة الفرعية الكبيرة لتكتمل بنية الريبوسوم.</p>
+        </div>
+        <div class="note-card">
+          <h4>2) الاستطالة (Elongation)</h4>
+          <p>يدخل tRNA جديد إلى الموقع A يحمل المضاد المكمّل للكودون التالي، ويتكوّن رباط ببتيدي بين الحمض الأميني الجديد وسلسلة الببتيد المتنامية، ثم ينتقل الريبوسوم للكودون التالي (انتقال/Translocation) ويخرج الـ tRNA الفارغ من الموقع E.</p>
+        </div>
+        <div class="note-card">
+          <h4>3) الإنهاء (Termination)</h4>
+          <p>عند وصول الريبوسوم لكودون توقف (UAA أو UAG أو UGA)، يرتبط بروتين "عامل التحرير" (Release Factor) بالموقع، فيتحرر عديد الببتيد المكتمل وتنفصل الوحدتان الفرعيتان للريبوسوم.</p>
+        </div>
+      </div>
+      <p>بهذا تكتمل دورة التعبير الجيني: من الدنا في النواة، إلى pre-mRNA يُعالَج إلى mRNA ناضج، إلى السيتوبلازم حيث يُترجم على الريبوسومات إلى سلسلة من الأحماض الأمينية تُكوّن البروتين.</p>
+    </section>
+
+    <!-- 12.6 -->
+    <section class="lesson-block" id="chromosome">
+      <span class="tag">12.6</span>
+      <h2>تركيب الكروموسوم اليوكاريوتي (Structure of the Eukaryotic Chromosome)</h2>
+      <p>يحتوي كل كروموسوم على جزيء دنا خطي واحد، لكنه يتكوّن من أكثر من 50٪ بروتينات؛ بعضها مرتبط بتصنيع الدنا والـ RNA، وأهمها <span class="term">الهستونات (Histones)</span> التي تلعب دوراً تركيبياً أساسياً، وهي أكثر بروتينات الكروموسوم وفرة، وتوجد منها خمسة أنواع رئيسية مسؤولة عن "تعبئة" الدنا داخل النواة.</p>
+      <p>يلتف حلزون الدنا المزدوج حول مجموعة من ثماني جزيئات هستون لتكوين وحدة تُسمى <span class="term">النيوكليوسوم (Nucleosome)</span> — أشبه بـ"خرزات على خيط" — وتتصل النيوكليوسومات ببعضها بواسطة دنا "رابط" (Linker DNA).</p>
+      <div class="keybox">
+        <b>مستويات تعبئة الدنا (من الأبسط إلى الأكثر تكثفاً):</b>
+        <p>1) التفاف الدنا حول الهستونات (نيوكليوسومات: "خرزات على خيط") ← 2) تشكّل بنية متعرجة ثلاثية الأبعاد بمساعدة الهستون H1 (ليف 30 نانومتر) ← 3) التفاف فضفاض على شكل حلقات شعاعية ← 4) تكثّف الحلقات الشعاعية لتكوين الكروماتين المتغاير (Heterochromatin) ← 5) تشكّل الكروموسوم في الطور الاستوائي بمساعدة سقالة بروتينية.</p>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<section class="quiz-intro" id="quiz">
+  <div class="wrap">
+    <h2>اختبر نفسك — Chapter 12 Quiz</h2>
+    <p><span class="qcount">50</span> سؤال إنجليزي من نوع اختيار من متعدد يغطي كل نقاط الفصل. اضغط على "Show Answer" تحت كل سؤال لإظهار الإجابة الصحيحة.</p>
+  </div>
+</section>
+
+<section class="quiz-section">
+  <div class="wrap">
+    <div class="quiz-toolbar">
+      <span style="color:var(--ink-soft); font-size:.85rem;">50 Questions · Multiple Choice</span>
+      <div style="display:flex; gap:10px;">
+        <button id="showAllBtn" type="button">Show All Answers</button>
+        <button id="hideAllBtn" type="button">Hide All Answers</button>
+      </div>
+    </div>
+
+    <div class="qgrid">
+
+      <div class="qa-item"><div class="qhead"><span class="qnum">1.</span><span class="qtext">Griffith's experiment with pneumococcus strains demonstrated:</span></div>
+        <ul class="opts"><li><b>A)</b> DNA replication</li><li><b>B)</b> Transformation</li><li><b>C)</b> Translation</li><li><b>D)</b> Apoptosis</li></ul>
+        <details><summary>Show Answer</summary><div class="answer-box"><span class="ans-letter">B.</span> Griffith showed that virulence could be passed from a dead strain to a living strain — transformation.</div></details></div>
+
+      <div class="qa-item"><div class="qhead"><span class="qnum">2.</span><span class="qtext">In Griffith's experiment, mice injected with heat-killed S strain plus live R strain:</span></div>
+        <ul class="opts"><li><b>A)</b> Survived with no effect</li><li><b>B)</b> Died, and live S strain was recovered</li><li><b>C)</b> Developed immunity only</li><li><b>D)</b> Showed no bacterial growth</li></ul>
+        <details><summary>Show Answer</summary><div class="answer-box"><span class="ans-letter">B.</span> The mice died, and live S strain was recovered from them.</div></details></div>
+
+      <div class="qa-item"><div class="qhead"><span class="qnum">3.</span><span class="qtext">Avery and colleagues showed that the transforming substance is:</span></div>
+        <ul class="opts"><li><b>A)</b> Protein</li><li><b>B)</b> DNA</li><li><b>C)</b> Lipid</li><li><b>D)</b> A capsule polysaccharide alone</li></ul>
+        <details><summary>Show Answer</summary><div class="answer-box"><span class="ans-letter">B.</span> Avery discovered that DNA is the transforming substance.</div></details></div>
+
+      <div class="qa-item"><div class="qhead"><span class="qnum">4.</span><span class="qtext">Green fluorescent protein (GFP), often used as a genetic marker, originally comes from:</span></div>
+        <ul class="opts"><li><b>A)</b> Bacteria</li><li><b>B)</b> A jellyfish gene</li><li><b>C)</b> Human cells</li><li><b>D)</b> Yeast</li></ul>
+        <details><summary>Show Answer</summary><div class="answer-box"><span class="ans-letter">B.</span> A jellyfish gene codes for GFP, which can be transferred to other organisms.</div></details></div>
+
+      <div class="qa-item"><div class="qhead"><span class="qnum">5.</span><span class="qtext">According to Chargaff's rules:</span></div>
+        <ul class="opts"><li><b>A)</b> A = G and T = C</li><li><b>B)</b> A = T and G = C</li><li><b>C)</b> All four bases are always equal</li><li><b>D)</b> Base ratios are identical across all species</li></ul>
+        <details><summary>Show Answer</summary><div class="answer-box"><span class="ans-letter">B.</span> In each species, the amount of A equals T, and G equals C.</div></details></div>
+
+      <div class="qa-item"><div class="qhead"><span class="qnum">6.</span><span class="qtext">Which pair of bases are purines?</span></div>
+        <ul class="opts"><li><b>A)</b> Adenine and Guanine</li><li><b>B)</b> Thymine and Cytosine</li><li><b>C)</b> Adenine and Cytosine</li><li><b>D)</b> Guanine and Uracil</li></ul>
+        <details><summary>Show Answer</summary><div class="answer-box"><span class="ans-letter">A.</span> Adenine (A) and Guanine (G) are purine nucleotides.</div></details></div>
+
+      <div class="qa-item"><div class="qhead"><span class="qnum">7.</span><span class="qtext">Rosalind Franklin's contribution to discovering DNA structure was based on:</span></div>
+        <ul class="opts"><li><b>A)</b> X-ray diffraction images of DNA fibers</li><li><b>B)</b> The Ames test</li><li><b>C)</b> PCR amplification</li><li><b>D)</b> Gel electrophoresis</li></ul>
+        <details><summary>Show Answer</summary><div class="answer-box"><span class="ans-letter">A.</span> Franklin's X-ray diffraction photographs showed DNA was helical with a repeating structure.</div></details></div>
+
+      <div class="qa-item"><div class="qhead"><span class="qnum">8.</span><span class="qtext">Watson and Crick proposed the DNA double helix model in:</span></div>
+        <ul class="opts"><li><b>A)</b> 1928</li><li><b>B)</b> 1953</li><li><b>C)</b> 1962</li><li><b>D)</b> 2000</li></ul>
+        <details><summary>Show Answer</summary><div class="answer-box"><span class="ans-letter">B.</span> The Watson and Crick model was proposed in 1953 (Nobel Prize in 1962).</div></details></div>
+
+      <div class="qa-item"><div class="qhead"><span class="qnum">9.</span><span class="qtext">In the DNA double helix, the "rungs" of the twisted ladder are formed by:</span></div>
+        <ul class="opts"><li><b>A)</b> Sugar-phosphate backbones</li><li><b>B)</b> Hydrogen-bonded base pairs</li><li><b>C)</b> Histone proteins</li><li><b>D)</b> Ribosomes</li></ul>
+        <details><summary>Show Answer</summary><div class="answer-box"><span class="ans-letter">B.</span> Hydrogen-bonded complementary base pairs form the rungs; the sides are sugar-phosphate backbones.</div></details></div>
+
+      <div class="qa-item"><div class="qhead"><span class="qnum">10.</span><span class="qtext">DNA replication is described as "semiconservative" because:</span></div>
+        <ul class="opts"><li><b>A)</b> Both strands of the daughter molecule are entirely new</li><li><b>B)</b> Each daughter molecule has one old (template) strand and one new strand</li><li><b>C)</b> No new nucleotides are used</li><li><b>D)</b> Only RNA is conserved</li></ul>
+        <details><summary>Show Answer</summary><div class="answer-box"><span class="ans-letter">B.</span> Each strand of the parental molecule serves as a template for a new strand.</div></details></div>
+
+      <div class="qa-item"><div class="qhead"><span class="qnum">11.</span><span class="qtext">Which of the following is NOT one of the three steps of DNA replication?</span></div>
+        <ul class="opts"><li><b>A)</b> Unwinding of the parental strands</li><li><b>B)</b> Complementary base pairing</li><li><b>C)</b> Joining of nucleotides to form a new strand</li><li><b>D)</b> Splicing of introns</li></ul>
+        <details><summary>Show Answer</summary><div class="answer-box"><span class="ans-letter">D.</span> Intron splicing occurs during mRNA processing, not DNA replication.</div></details></div>
+
+      <div class="qa-item"><div class="qhead"><span class="qnum">12.</span><span class="qtext">Prokaryotic DNA replication typically:</span></div>
+        <ul class="opts"><li><b>A)</b> Begins at numerous points along a linear chromosome</li><li><b>B)</b> Begins at a single origin and proceeds in both directions around a circular chromosome</li><li><b>C)</b> Occurs only once per cell's lifetime</li><li><b>D)</b> Does not require DNA polymerase</li></ul>
+        <details><summary>Show Answer</summary><div class="answer-box"><span class="ans-letter">B.</span> Replication starts at the origin and proceeds in both directions, producing two circles.</div></details></div>
+
+      <div class="qa-item"><div class="qhead"><span class="qnum">13.</span><span class="qtext">Eukaryotic DNA replication differs from prokaryotic replication in that it:</span></div>
+        <ul class="opts"><li><b>A)</b> Begins at numerous points along each linear chromosome</li><li><b>B)</b> Uses only one origin of replication</li><li><b>C)</b> Does not involve template strands</li><li><b>D)</b> Occurs in the cytoplasm</li></ul>
+        <details><summary>Show Answer</summary><div class="answer-box"><span class="ans-letter">A.</span> Eukaryotic replication begins at many origins, forming multiple replication bubbles.</div></details></div>
+
+      <div class="qa-item"><div class="qhead"><span class="qnum">14.</span><span class="qtext">The lagging strand is synthesized as short segments called:</span></div>
+        <ul class="opts"><li><b>A)</b> Telomeres</li><li><b>B)</b> Okazaki fragments</li><li><b>C)</b> Exons</li><li><b>D)</b> Spliceosomes</li></ul>
+        <details><summary>Show Answer</summary><div class="answer-box"><span class="ans-letter">B.</span> The lagging strand is built discontinuously as Okazaki fragments.</div></details></div>
+
+      <div class="qa-item"><div class="qhead"><span class="qnum">15.</span><span class="qtext">DNA ligase functions during replication to:</span></div>
+        <ul class="opts"><li><b>A)</b> Unwind the double helix</li><li><b>B)</b> Seal together Okazaki fragments</li><li><b>C)</b> Translate mRNA</li><li><b>D)</b> Form the spindle</li></ul>
+        <details><summary>Show Answer</summary><div class="answer-box"><span class="ans-letter">B.</span> DNA ligase joins Okazaki fragments on the lagging strand.</div></details></div>
+
+      <div class="qa-item"><div class="qhead"><span class="qnum">16.</span><span class="qtext">Approximately how often does DNA polymerase make an uncorrected error?</span></div>
+        <ul class="opts"><li><b>A)</b> 1 in 100</li><li><b>B)</b> 1 in 1,000</li><li><b>C)</b> 1 in 100,000 base pairs replicated</li><li><b>D)</b> Never</li></ul>
+        <details><summary>Show Answer</summary><div class="answer-box"><span class="ans-letter">C.</span> DNA polymerase makes about one mistake per 100,000 base pairs, but it proofreads and corrects most errors.</div></details></div>
+
+      <div class="qa-item"><div class="qhead"><span class="qnum">17.</span><span class="qtext">Beadle and Tatum's experiments with Neurospora crassa led to the hypothesis:</span></div>
+        <ul class="opts"><li><b>A)</b> One-gene-one-enzyme</li><li><b>B)</b> Semiconservative replication</li><li><b>C)</b> The central dogma</li><li><b>D)</b> Chargaff's rules</li></ul>
+        <details><summary>Show Answer</summary><div class="answer-box"><span class="ans-letter">A.</span> They proposed that each gene specifies the synthesis of one enzyme.</div></details></div>
+
+      <div class="qa-item"><div class="qhead"><span class="qnum">18.</span><span class="qtext">The central dogma of molecular biology describes the flow of information as:</span></div>
+        <ul class="opts"><li><b>A)</b> Protein → RNA → DNA</li><li><b>B)</b> DNA → RNA → Protein</li><li><b>C)</b> RNA → Protein → DNA</li><li><b>D)</b> DNA → Protein directly</li></ul>
+        <details><summary>Show Answer</summary><div class="answer-box"><span class="ans-letter">B.</span> DNA determines RNA sequence, and RNA determines protein structure.</div></details></div>
+
+      <div class="qa-item"><div class="qhead"><span class="qnum">19.</span><span class="qtext">Compared to DNA, RNA nucleotides:</span></div>
+        <ul class="opts"><li><b>A)</b> Contain ribose instead of deoxyribose, and uracil instead of thymine</li><li><b>B)</b> Contain deoxyribose and thymine, just like DNA</li><li><b>C)</b> Lack a phosphate group</li><li><b>D)</b> Are double-stranded</li></ul>
+        <details><summary>Show Answer</summary><div class="answer-box"><span class="ans-letter">A.</span> RNA uses ribose sugar and uracil (U) in place of thymine (T).</div></details></div>
+
+      <div class="qa-item"><div class="qhead"><span class="qnum">20.</span><span class="qtext">Which type of RNA carries the genetic message from DNA to the ribosomes?</span></div>
+        <ul class="opts"><li><b>A)</b> tRNA</li><li><b>B)</b> rRNA</li><li><b>C)</b> mRNA</li><li><b>D)</b> snRNA</li></ul>
+        <details><summary>Show Answer</summary><div class="answer-box"><span class="ans-letter">C.</span> mRNA takes the message from DNA in the nucleus to ribosomes in the cytoplasm.</div></details></div>
+
+      <div class="qa-item"><div class="qhead"><span class="qnum">21.</span><span class="qtext">Which RNA type transfers a specific amino acid to the ribosome?</span></div>
+        <ul class="opts"><li><b>A)</b> mRNA</li><li><b>B)</b> tRNA</li><li><b>C)</b> rRNA</li><li><b>D)</b> Pre-mRNA</li></ul>
+        <details><summary>Show Answer</summary><div class="answer-box"><span class="ans-letter">B.</span> tRNA transfers the appropriate amino acid to the ribosome.</div></details></div>
+
+      <div class="qa-item"><div class="qhead"><span class="qnum">22.</span><span class="qtext">A codon consists of how many mRNA bases?</span></div>
+        <ul class="opts"><li><b>A)</b> One</li><li><b>B)</b> Two</li><li><b>C)</b> Three</li><li><b>D)</b> Four</li></ul>
+        <details><summary>Show Answer</summary><div class="answer-box"><span class="ans-letter">C.</span> Codons are triplets — three bases long.</div></details></div>
+
+      <div class="qa-item"><div class="qhead"><span class="qnum">23.</span><span class="qtext">How many possible codons exist using the four mRNA bases?</span></div>
+        <ul class="opts"><li><b>A)</b> 20</li><li><b>B)</b> 4</li><li><b>C)</b> 64</li><li><b>D)</b> 100</li></ul>
+        <details><summary>Show Answer</summary><div class="answer-box"><span class="ans-letter">C.</span> There are 4³ = 64 possible triplet codons.</div></details></div>
+
+      <div class="qa-item"><div class="qhead"><span class="qnum">24.</span><span class="qtext">The start codon, which also codes for methionine, is:</span></div>
+        <ul class="opts"><li><b>A)</b> UAA</li><li><b>B)</b> AUG</li><li><b>C)</b> UGA</li><li><b>D)</b> GGG</li></ul>
+        <details><summary>Show Answer</summary><div class="answer-box"><span class="ans-letter">B.</span> AUG is the start codon and codes for methionine.</div></details></div>
+
+      <div class="qa-item"><div class="qhead"><span class="qnum">25.</span><span class="qtext">Which property of the genetic code means almost all organisms use it the same way?</span></div>
+        <ul class="opts"><li><b>A)</b> Degenerate</li><li><b>B)</b> Universal</li><li><b>C)</b> Unambiguous</li><li><b>D)</b> Punctuated</li></ul>
+        <details><summary>Show Answer</summary><div class="answer-box"><span class="ans-letter">B.</span> The genetic code is universal across nearly all organisms.</div></details></div>
+
+      <div class="qa-item"><div class="qhead"><span class="qnum">26.</span><span class="qtext">The genetic code is described as "degenerate" because:</span></div>
+        <ul class="opts"><li><b>A)</b> Most amino acids are specified by more than one codon</li><li><b>B)</b> Each codon specifies more than one amino acid</li><li><b>C)</b> It only works in bacteria</li><li><b>D)</b> It has no stop codons</li></ul>
+        <details><summary>Show Answer</summary><div class="answer-box"><span class="ans-letter">A.</span> With 64 codons for 20 amino acids, most amino acids have multiple codons.</div></details></div>
+
+      <div class="qa-item"><div class="qhead"><span class="qnum">27.</span><span class="qtext">"Unambiguous" means that:</span></div>
+        <ul class="opts"><li><b>A)</b> Each codon specifies only one amino acid</li><li><b>B)</b> Codons can be read in any direction</li><li><b>C)</b> Amino acids have no codons</li><li><b>D)</b> All codons are stop codons</li></ul>
+        <details><summary>Show Answer</summary><div class="answer-box"><span class="ans-letter">A.</span> Each codon specifies only one of the 20 amino acids.</div></details></div>
+
+      <div class="qa-item"><div class="qhead"><span class="qnum">28.</span><span class="qtext">Transcription is the process of:</span></div>
+        <ul class="opts"><li><b>A)</b> Copying DNA into another DNA molecule</li><li><b>B)</b> Using DNA as a template to produce an RNA molecule</li><li><b>C)</b> Assembling amino acids into a protein</li><li><b>D)</b> Splitting a cell into two daughter cells</li></ul>
+        <details><summary>Show Answer</summary><div class="answer-box"><span class="ans-letter">B.</span> Transcription produces an RNA molecule using a DNA segment as template.</div></details></div>
+
+      <div class="qa-item"><div class="qhead"><span class="qnum">29.</span><span class="qtext">The enzyme responsible for linking RNA nucleotides during transcription is:</span></div>
+        <ul class="opts"><li><b>A)</b> DNA polymerase</li><li><b>B)</b> RNA polymerase</li><li><b>C)</b> DNA ligase</li><li><b>D)</b> Restriction enzyme</li></ul>
+        <details><summary>Show Answer</summary><div class="answer-box"><span class="ans-letter">B.</span> RNA polymerase connects the loose RNA nucleotides together.</div></details></div>
+
+      <div class="qa-item"><div class="qhead"><span class="qnum">30.</span><span class="qtext">Transcription begins at the ___ and ends at the ___.</span></div>
+        <ul class="opts"><li><b>A)</b> Terminator; promoter</li><li><b>B)</b> Promoter; terminator</li><li><b>C)</b> Codon; anticodon</li><li><b>D)</b> Exon; intron</li></ul>
+        <details><summary>Show Answer</summary><div class="answer-box"><span class="ans-letter">B.</span> Transcription starts at the promoter and ends at the terminator.</div></details></div>
+
+      <div class="qa-item"><div class="qhead"><span class="qnum">31.</span><span class="qtext">The 5′ cap added to pre-mRNA functions to:</span></div>
+        <ul class="opts"><li><b>A)</b> Help the ribosome determine where translation begins</li><li><b>B)</b> Code for a stop codon</li><li><b>C)</b> Attach the mRNA to DNA permanently</li><li><b>D)</b> Splice out introns</li></ul>
+        <details><summary>Show Answer</summary><div class="answer-box"><span class="ans-letter">A.</span> The cap helps a ribosome determine where to attach for translation.</div></details></div>
+
+      <div class="qa-item"><div class="qhead"><span class="qnum">32.</span><span class="qtext">The poly-A tail added to the 3′ end of pre-mRNA functions to:</span></div>
+        <ul class="opts"><li><b>A)</b> Facilitate transport out of the nucleus and inhibit mRNA degradation</li><li><b>B)</b> Code for additional amino acids</li><li><b>C)</b> Serve as the start codon</li><li><b>D)</b> Bind directly to ribosomal RNA only</li></ul>
+        <details><summary>Show Answer</summary><div class="answer-box"><span class="ans-letter">A.</span> The poly-A tail aids nuclear export and protects mRNA from hydrolytic enzymes.</div></details></div>
+
+      <div class="qa-item"><div class="qhead"><span class="qnum">33.</span><span class="qtext">Exons differ from introns in that exons are:</span></div>
+        <ul class="opts"><li><b>A)</b> Removed before translation</li><li><b>B)</b> Expressed (retained in mature mRNA)</li><li><b>C)</b> Found only in prokaryotes</li><li><b>D)</b> Never transcribed</li></ul>
+        <details><summary>Show Answer</summary><div class="answer-box"><span class="ans-letter">B.</span> Exons are the expressed segments; introns occur between exons and are removed.</div></details></div>
+
+      <div class="qa-item"><div class="qhead"><span class="qnum">34.</span><span class="qtext">The spliceosome's main role is to:</span></div>
+        <ul class="opts"><li><b>A)</b> Excise introns and splice exons together</li><li><b>B)</b> Replicate DNA</li><li><b>C)</b> Translate mRNA into protein</li><li><b>D)</b> Form the centromere</li></ul>
+        <details><summary>Show Answer</summary><div class="answer-box"><span class="ans-letter">A.</span> Spliceosome complexes remove introns and join exons to form mature mRNA.</div></details></div>
+
+      <div class="qa-item"><div class="qhead"><span class="qnum">35.</span><span class="qtext">In prokaryotes, some introns remove themselves from pre-mRNA through a process called:</span></div>
+        <ul class="opts"><li><b>A)</b> Self-splicing</li><li><b>B)</b> Transformation</li><li><b>C)</b> Translation</li><li><b>D)</b> Negative feedback</li></ul>
+        <details><summary>Show Answer</summary><div class="answer-box"><span class="ans-letter">A.</span> The intron itself can enzymatically splice itself out — self-splicing.</div></details></div>
+
+      <div class="qa-item"><div class="qhead"><span class="qnum">36.</span><span class="qtext">Translation is best described as:</span></div>
+        <ul class="opts"><li><b>A)</b> Copying DNA to DNA</li><li><b>B)</b> Translating a nucleic acid sequence into a protein sequence</li><li><b>C)</b> Splicing introns</li><li><b>D)</b> Folding DNA into chromatin</li></ul>
+        <details><summary>Show Answer</summary><div class="answer-box"><span class="ans-letter">B.</span> Translation converts the mRNA codon sequence into an amino acid sequence.</div></details></div>
+
+      <div class="qa-item"><div class="qhead"><span class="qnum">37.</span><span class="qtext">Each tRNA molecule has two key binding sites: one for the mRNA codon, and one for:</span></div>
+        <ul class="opts"><li><b>A)</b> A specific amino acid</li><li><b>B)</b> DNA polymerase</li><li><b>C)</b> A ribosomal subunit only</li><li><b>D)</b> Another tRNA</li></ul>
+        <details><summary>Show Answer</summary><div class="answer-box"><span class="ans-letter">A.</span> One tRNA site binds the mRNA (via anticodon); the other binds a specific amino acid.</div></details></div>
+
+      <div class="qa-item"><div class="qhead"><span class="qnum">38.</span><span class="qtext">tRNA synthetases function to:</span></div>
+        <ul class="opts"><li><b>A)</b> Attach the correct amino acid to the correct tRNA</li><li><b>B)</b> Cleave DNA at restriction sites</li><li><b>C)</b> Unwind the DNA double helix</li><li><b>D)</b> Add the poly-A tail</li></ul>
+        <details><summary>Show Answer</summary><div class="answer-box"><span class="ans-letter">A.</span> tRNA synthetases match each tRNA with its correct amino acid.</div></details></div>
+
+      <div class="qa-item"><div class="qhead"><span class="qnum">39.</span><span class="qtext">A completed ribosome has three binding sites known as:</span></div>
+        <ul class="opts"><li><b>A)</b> E, P, and A sites</li><li><b>B)</b> S, M, and L sites</li><li><b>C)</b> Cap, tail, and primer sites</li><li><b>D)</b> G1, S, and G2 sites</li></ul>
+        <details><summary>Show Answer</summary><div class="answer-box"><span class="ans-letter">A.</span> The E (exit), P (peptide), and A (amino acid) sites facilitate tRNA-mRNA pairing.</div></details></div>
+
+      <div class="qa-item"><div class="qhead"><span class="qnum">40.</span><span class="qtext">The initiator tRNA always:</span></div>
+        <ul class="opts"><li><b>A)</b> Has the anticodon UAC and carries methionine</li><li><b>B)</b> Binds at the A site first</li><li><b>C)</b> Carries a stop codon</li><li><b>D)</b> Lacks an anticodon</li></ul>
+        <details><summary>Show Answer</summary><div class="answer-box"><span class="ans-letter">A.</span> The initiator tRNA has anticodon UAC, carries methionine, and binds the P site.</div></details></div>
+
+      <div class="qa-item"><div class="qhead"><span class="qnum">41.</span><span class="qtext">During elongation, a peptide bond forms between:</span></div>
+        <ul class="opts"><li><b>A)</b> Two mRNA codons</li><li><b>B)</b> The growing polypeptide chain and the newly arrived amino acid</li><li><b>C)</b> DNA and RNA polymerase</li><li><b>D)</b> Two ribosomal subunits</li></ul>
+        <details><summary>Show Answer</summary><div class="answer-box"><span class="ans-letter">B.</span> A peptide bond connects the existing chain to the new amino acid at the A site.</div></details></div>
+
+      <div class="qa-item"><div class="qhead"><span class="qnum">42.</span><span class="qtext">Translation termination occurs when the ribosome reaches:</span></div>
+        <ul class="opts"><li><b>A)</b> The start codon</li><li><b>B)</b> A stop codon (UAA, UAG, or UGA)</li><li><b>C)</b> The poly-A tail directly</li><li><b>D)</b> The promoter</li></ul>
+        <details><summary>Show Answer</summary><div class="answer-box"><span class="ans-letter">B.</span> A stop codon does not code for an amino acid and signals termination.</div></details></div>
+
+      <div class="qa-item"><div class="qhead"><span class="qnum">43.</span><span class="qtext">At termination, the polypeptide is released from the last tRNA by a protein called the:</span></div>
+        <ul class="opts"><li><b>A)</b> Release factor</li><li><b>B)</b> Initiation factor</li><li><b>C)</b> RNA polymerase</li><li><b>D)</b> Spliceosome</li></ul>
+        <details><summary>Show Answer</summary><div class="answer-box"><span class="ans-letter">A.</span> A release factor binds the stop codon and cleaves the polypeptide free.</div></details></div>
+
+      <div class="qa-item"><div class="qhead"><span class="qnum">44.</span><span class="qtext">A eukaryotic chromosome is composed of a single DNA molecule plus:</span></div>
+        <ul class="opts"><li><b>A)</b> More than 50% protein, mainly histones</li><li><b>B)</b> Only lipids</li><li><b>C)</b> Only carbohydrates</li><li><b>D)</b> No additional molecules</li></ul>
+        <details><summary>Show Answer</summary><div class="answer-box"><span class="ans-letter">A.</span> Chromosomes are composed of more than 50% protein, mostly histones.</div></details></div>
+
+      <div class="qa-item"><div class="qhead"><span class="qnum">45.</span><span class="qtext">Histones primarily play a role in:</span></div>
+        <ul class="opts"><li><b>A)</b> Catalyzing DNA replication only</li><li><b>B)</b> Structural packaging of DNA</li><li><b>C)</b> Forming the cell membrane</li><li><b>D)</b> Carrying amino acids to ribosomes</li></ul>
+        <details><summary>Show Answer</summary><div class="answer-box"><span class="ans-letter">B.</span> Histones are structural proteins responsible for packaging DNA.</div></details></div>
+
+      <div class="qa-item"><div class="qhead"><span class="qnum">46.</span><span class="qtext">A nucleosome consists of DNA wound around how many histone molecules?</span></div>
+        <ul class="opts"><li><b>A)</b> Two</li><li><b>B)</b> Four</li><li><b>C)</b> Eight</li><li><b>D)</b> Sixteen</li></ul>
+        <details><summary>Show Answer</summary><div class="answer-box"><span class="ans-letter">C.</span> DNA is wound around a core of eight histone molecules to form a nucleosome.</div></details></div>
+
+      <div class="qa-item"><div class="qhead"><span class="qnum">47.</span><span class="qtext">Nucleosomes are connected to one another by:</span></div>
+        <ul class="opts"><li><b>A)</b> Linker DNA</li><li><b>B)</b> Spindle fibers</li><li><b>C)</b> Okazaki fragments</li><li><b>D)</b> Telomerase</li></ul>
+        <details><summary>Show Answer</summary><div class="answer-box"><span class="ans-letter">A.</span> "Linker" DNA joins adjacent nucleosomes, like beads on a string.</div></details></div>
+
+      <div class="qa-item"><div class="qhead"><span class="qnum">48.</span><span class="qtext">The gene is functionally equivalent to which language unit?</span></div>
+        <ul class="opts"><li><b>A)</b> A letter</li><li><b>B)</b> A sentence</li><li><b>C)</b> A paragraph only</li><li><b>D)</b> A punctuation mark</li></ul>
+        <details><summary>Show Answer</summary><div class="answer-box"><span class="ans-letter">B.</span> The gene is described as the functional equivalent of a "sentence."</div></details></div>
+
+      <div class="qa-item"><div class="qhead"><span class="qnum">49.</span><span class="qtext">One proposed function of introns is that they may:</span></div>
+        <ul class="opts"><li><b>A)</b> Allow exons to combine in different ways, producing different mRNAs</li><li><b>B)</b> Always code for a single fixed protein</li><li><b>C)</b> Prevent any gene expression</li><li><b>D)</b> Replace the need for a promoter</li></ul>
+        <details><summary>Show Answer</summary><div class="answer-box"><span class="ans-letter">A.</span> Different exon combinations from one gene can yield different mRNAs (alternative splicing).</div></details></div>
+
+      <div class="qa-item"><div class="qhead"><span class="qnum">50.</span><span class="qtext">Overall, which best summarizes gene expression covered in this chapter?</span></div>
+        <ul class="opts"><li><b>A)</b> DNA is transcribed into mRNA, which is translated into protein at the ribosome</li><li><b>B)</b> Proteins are directly copied from DNA without RNA</li><li><b>C)</b> mRNA is translated directly into DNA</li><li><b>D)</b> tRNA is transcribed from protein</li></ul>
+        <details><summary>Show Answer</summary><div class="answer-box"><span class="ans-letter">A.</span> Gene expression flows DNA → (transcription) → mRNA → (translation) → protein.</div></details></div>
+
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <nav class="chapter-pager">
+    <a href="chapter9.html">⟵ الفصل السابق: دورة الخلية</a>
+    <a href="chapter13.html">الفصل التالي: الطفرات الجينية ⟶</a>
+  </nav>
+</div>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>مرجع دراسي شخصي — Biology (Mader &amp; Windelspecht), Chapter 12</span>
+    <a href="index.html">العودة للرئيسية</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
